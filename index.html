@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para una persona increíble</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Feliz Día de la Madre 🌸</h1>
+            <p class="intro">Usted es una persona que dejó huella en mi corazón. Toque cada botón para leer lo que preparé para usted.</p>
+        </header>
+
+        <div class="menu-grid">
+            <button class="btn-card" onclick="showContent('poema')">
+                <span class="icon">📜</span>
+                <span class="text">Un poema para la mejor suegra del mundo</span>
+            </button>
+            
+            <button class="btn-card" onclick="showContent('texto')">
+                <span class="icon">✉️</span>
+                <span class="text">Un texto con mucho cariño</span>
+            </button>
+
+            <button class="btn-card" onclick="showContent('recuerdo')">
+                <span class="icon">✨</span>
+                <span class="text">Un mensaje desde el corazón</span>
+            </button>
+
+            <button class="btn-card" onclick="showContent('gracias')">
+                <span class="icon">🙏</span>
+                <span class="text">Un agradecimiento infinito</span>
+            </button>
+        </div>
+
+        <!-- Pantalla Modal para el contenido -->
+        <div id="modal" class="modal">
+            <div class="modal-content">
+                <span class="close" onclick="closeModal()">&times;</span>
+                <div id="display-text" class="display-text"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
